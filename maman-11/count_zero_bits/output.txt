@@ -1,0 +1,6 @@
+Number of zero bits in 1 is 31 
+Number of zero bits in 5 is 30
+Number of zero bits in 10 is 30
+Number of zero bits in 15 is 28
+Number of zero bits in 28 is 29
+Number of zero bits in 37 is 29
